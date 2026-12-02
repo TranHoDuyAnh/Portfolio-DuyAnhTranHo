@@ -102,6 +102,49 @@ export const profile: ProfileData = {
   },
   experience: [
     {
+      company: "Altisss High Technology JSC (Công ty CP Công nghệ cao Altisss)",
+      role: {
+        en: "Software Engineer (Full-Stack & Multi-Platform)",
+        vi: "Kỹ Sư Phần Mềm (Full-Stack & Đa Nền Tảng)",
+      },
+      period: "28/09/2026 - Present",
+      type: {
+        en: "Full-Time",
+        vi: "Toàn thời gian",
+      },
+      responsibilities: [
+        {
+          en: "Developed multi-platform stock trading applications (Web, Mobile iOS/Android, Desktop) using Flutter/React Native and scalable ReactJS (Hooks, Redux, Material UI).",
+          vi: "Phát triển hệ thống Website & App giao dịch chứng khoán đa nền tảng (Web, Mobile iOS/Android, Desktop) bằng Flutter/React Native và ReactJS (Hooks, Redux, Material UI).",
+        },
+        {
+          en: "Converted Figma/Adobe XD designs into responsive, standardized, pixel-perfect UI components with consistent user experience.",
+          vi: "Chuyển đổi chính xác bản thiết kế UI/UX (Figma/Adobe XD) thành giao diện chuẩn hóa, nhất quán và tối ưu Responsive.",
+        },
+        {
+          en: "Built clean, modular server-side services with Node.js, implementing Event-driven Architecture and RESTful APIs for seamless front-end/back-end integration.",
+          vi: "Xây dựng mã nguồn Server-side mô-đun bằng Node.js theo kiến trúc hướng sự kiện (Event-driven Architecture) và phát triển RESTful API.",
+        },
+        {
+          en: "Optimized performance (load speed, trading latency, resource utilization) for high concurrency and strengthened trading data security through vulnerability reviews.",
+          vi: "Tối ưu hiệu năng (tốc độ tải, độ trễ giao dịch, tài nguyên) phục vụ tải cao (High Concurrency) và rà soát, triển khai bảo mật dữ liệu giao dịch.",
+        },
+        {
+          en: "Collaborated with UX/UI and engineering teams on business logic integration, Unit/Integration testing, and debugging to uphold code quality.",
+          vi: "Phối hợp với đội ngũ UX/UI & Dev tích hợp logic nghiệp vụ, thực hiện kiểm thử (Unit/Integration Test) và debugging nhằm duy trì chất lượng mã nguồn.",
+        },
+      ],
+      techStack: [
+        "ReactJS",
+        "Redux",
+        "Material UI",
+        "Flutter / React Native",
+        "Node.js",
+        "Event-Driven Architecture",
+        "RESTful APIs",
+      ],
+    },
+    {
       company: "Wonder English Center",
       role: {
         en: "IT Systems & Automation Engineer / IT Executive",

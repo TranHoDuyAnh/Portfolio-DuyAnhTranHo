@@ -35,8 +35,8 @@ export function Experience() {
           </h2>
           <p className="text-zinc-600 dark:text-zinc-400 text-sm sm:text-base mt-2 max-w-2xl">
             {t({
-              en: "Hands-on engineering roles across software outsourcing, business systems automation, and commercial digital operations.",
-              vi: "Quá trình công tác thực tế trong phát triển phần mềm, tự động hóa hệ thống doanh nghiệp và vận hành số thương mại.",
+              en: "Hands-on engineering roles across fintech stock trading platforms, business systems automation, software outsourcing, and commercial digital operations.",
+              vi: "Quá trình công tác thực tế trong phát triển hệ thống giao dịch chứng khoán, tự động hóa doanh nghiệp, gia công phần mềm và vận hành số.",
             })}
           </p>
         </div>
